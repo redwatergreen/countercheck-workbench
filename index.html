@@ -1,0 +1,184 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Countercheck — Retail Operations</title>
+<style>
+*{box-sizing:border-box} :root{--bg:#f4f6f8;--white:#fff;--ink:#172132;--muted:#59677a;--line:#e3e8ef;--nav:#142337;--navtxt:#d9e3ec;--teal:#0e634f;--tealbg:#ddf2e9;--warn:#7b4d07;--warnbg:#fff0cf;--red:#a33827;--redbg:#fce8e4;--blue:#2c587c;--bluebg:#e8f0f8;font:14px/1.45 system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+body{margin:0}.app{min-height:100vh;display:grid;grid-template-columns:215px 1fr}aside{background:var(--nav);color:var(--navtxt);padding:25px 15px;position:sticky;top:0;height:100vh}.brand{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:760;margin:0 7px 29px;color:white}.logo{color:#132f2a;background:#a6eed4;border-radius:8px;width:29px;height:29px;display:grid;place-items:center}.nlabel{color:#a9b9c9;font-size:10px;letter-spacing:.14em;padding:0 9px;margin:18px 0 7px;font-weight:800}.nav{display:flex;flex-direction:column;gap:4px}.nav button{width:100%;text-align:left;color:var(--navtxt);background:none;border:0;padding:9px 10px;display:flex;align-items:center;gap:9px}.nav button:hover,.nav button[aria-current=page]{background:#30445b;color:white}.nav button[aria-current=page]{box-shadow:inset 3px 0 #a6eed4}.nav i{font-style:normal;width:16px;text-align:center;color:#a6eed4}.nav b{margin-left:auto;color:#b8d5ca}.footnote{color:#a9b9c9;font-size:11px;margin:22px 9px}.workspace{min-width:0}.top{height:51px;display:flex;justify-content:space-between;align-items:center;padding:0 28px;background:var(--white);border-bottom:1px solid var(--line);font-size:12px;gap:6px}.top strong{color:#35465b}.top .demo{color:var(--teal);font-weight:740}.top .demo:before{content:"";display:inline-block;width:7px;height:7px;background:#188268;border-radius:50%;margin-right:6px}.content{max-width:1470px;margin:auto;padding:23px 27px 34px}.intro{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:16px}.intro p,h1,h2,h3{margin:0}.intro p,.muted{color:var(--muted)}h1{font-size:30px;line-height:1.15;letter-spacing:-.035em;margin:2px 0 5px}h2{font-size:16px;letter-spacing:-.014em}h3{font-size:14px}.cap{color:var(--teal);font-size:10px;letter-spacing:.11em;text-transform:uppercase;font-weight:800}.split{display:grid;gap:12px;grid-template-columns:1.58fr 1fr;margin-bottom:12px}.card{background:var(--white);border:1px solid var(--line);border-radius:10px;min-width:0;box-shadow:0 1px 2px #17213206}.pad,.cardhead{padding:13px 15px}.cardhead{display:flex;justify-content:space-between;gap:8px;align-items:center}.cardhead p,.pad p{margin:3px 0 0;color:var(--muted)}.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin-bottom:12px}.kpi{padding:12px 14px}.kpi strong{display:block;font-size:26px;letter-spacing:-.04em;margin:4px 0 0}.sub{color:var(--muted);font-size:11px}.kpi span:first-child{color:#42516a;font-size:12px;font-weight:650}.mint{color:var(--teal)}.amber{color:var(--warn)}.tag{background:var(--bluebg);color:var(--blue);padding:3px 7px;border-radius:999px;font-size:11px;font-weight:660;display:inline-block;white-space:nowrap}.green{background:var(--tealbg);color:var(--teal)}.yellow{background:var(--warnbg);color:var(--warn)}.red{background:var(--redbg);color:var(--red)}.gray{background:#edf0f4;color:#566477}.button,button,input,select,textarea{font:inherit}button,.button{cursor:pointer;border-radius:6px;border:1px solid #d0d9e4;background:white;color:var(--ink);padding:6px 9px;font-size:12px;font-weight:670}button:hover{background:#eef2f6}button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #6891bb;outline-offset:2px}.primary{border-color:#135c50;background:#135c50;color:white}.primary:hover{background:#104b42}button:disabled{opacity:.55;cursor:not-allowed}.link{border:0;background:none;padding:1px;color:#234c72;text-align:left}.link:hover{text-decoration:underline;background:none}.chart{padding:0 15px 10px;display:grid;gap:5px;grid-template-columns:repeat(12,1fr);align-items:end;height:117px}.barcell{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px}.bar{background:#95cebd;border-radius:4px 4px 0 0;width:min(100%,25px);min-height:2px}.barcell:last-child .bar{background:#236f60}.barcell span{font-size:9px;color:#5d6b7f}.workitems{display:grid}.workitems button{border:0;border-radius:0;border-top:1px solid #edf0f4;padding:8px 14px;display:flex;gap:8px;align-items:center;text-align:left}.workitems .name{flex:1}.workitems .arrow{color:#52657c}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;white-space:nowrap}th{background:#f5f7fa;text-transform:uppercase;font-size:10px;color:#56657a;letter-spacing:.045em}th,td{padding:8px 12px;border-bottom:1px solid #ecf0f4}tr:last-child td{border-bottom:0}tbody tr:hover{background:#f8fafb}td{font-size:12px}.filters{display:flex;align-items:center;flex-wrap:wrap;gap:7px;padding:10px 12px;border-bottom:1px solid var(--line)}input,select,textarea{border:1px solid #ccd5e0;border-radius:6px;background:#fff;color:var(--ink);padding:7px 8px;font-size:12px}label.field{display:flex;flex-direction:column;gap:3px;font-size:11px;font-weight:700;color:#3a4a60}.form{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.wide{grid-column:1/-1}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding-top:10px}.actions span,.text-small{font-size:11px;color:var(--muted)}button svg{vertical-align:middle}.detailbar{display:flex;justify-content:space-between;gap:10px;align-items:center}.metricsline{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;background:#f4f7f9;padding:10px;border-radius:7px;margin:11px 0}.metricsline b{display:block}.timeline{padding-left:15px;margin:5px 0 0;color:var(--muted);font-size:12px}.timeline li{margin:4px 0}.empty{padding:18px;color:var(--muted)}.count{padding:7px 12px;color:var(--muted);font-size:11px}.notice{min-height:21px;margin:4px 0;color:var(--teal);font-weight:670;font-size:12px}.banner{background:#eef6f4;border:1px solid #d9eae5;border-radius:8px;padding:9px 11px;margin-bottom:11px;color:#28594d}.gate{margin:11px 13px}.smallpad{padding:8px 12px}.vlist{display:grid;gap:12px}
+@media(max-width:1000px){.app{grid-template-columns:179px 1fr}.content{padding:18px 15px}.top{padding:0 15px}.kpi strong{font-size:21px}} @media(max-width:700px){.app{display:block}aside{height:auto;position:static;padding:8px 9px}.brand{margin:2px 0 6px;font-size:16px}.logo{width:22px;height:22px}.nlabel,.footnote{display:none}.nav{flex-direction:row;flex-wrap:wrap}.nav button{width:auto;padding:4px 6px;font-size:11px}.nav i,.nav b{display:none}.top{height:38px}.content{padding:12px}.intro{align-items:flex-start;flex-direction:column}.cap{font-size:9px}.kpis{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.metricsline{grid-template-columns:1fr 1fr}.form{grid-template-columns:1fr}}
+</style></head><body><div class="app"><aside><div class="brand"><span class="logo" aria-hidden="true">◈</span> Countercheck</div><div class="nlabel">OPERATIONS</div><nav class="nav" aria-label="Workbench"></nav><div class="footnote">All records are synthetic.<br>Demo changes persist on reload in this tab.</div></aside><div class="workspace"><div class="top"><strong>Retail operations workspace</strong><span class="demo">Sandbox · sample data</span></div><main class="content" id="app"></main></div></div>
+<script>
+'use strict';
+const outlets=['Outlet A','Outlet B','Outlet C'],vendors=['Vendor 01','Vendor 02'];
+const itemLabels=['ITEM-014','ITEM-057','ITEM-083','ITEM-106','ITEM-191','ITEM-208','ITEM-255','ITEM-309'];
+const seededStates=['Delivered','Delivered','In transit','Awaiting dispatch','Delivered','Delivered','Returned','Delivered'];
+const orders=Array.from({length:36},(_,i)=>({id:'ORD-'+(4711+i),outlet:outlets[i%3],vendor:vendors[i%2],item:itemLabels[i%itemLabels.length],sku:'SKU-'+(201+(i%12)),units:1+(i%3),paid:2400+(i*647)%8900,cost:1150+(i*277)%4300,day:1+Math.floor(i/3),status:seededStates[Math.floor(i/3)%seededStates.length],ref:'PKG-'+(7300+i)}));
+const orderMap=new Map(orders.map(o=>[o.id,o]));
+const caseSeeds=[
+[0,'Cost mismatch','Invoice line exceeds estimate','New','Unassigned',1400],
+[2,'Return request','Return scan available','Waiting','Ops',0],
+[3,'Reship','Original parcel exception','New','Unassigned',0],
+[5,'Delivery exception','Carrier update requested','Waiting','Ops',0],
+[7,'Intercept','Stop request to dispatch','New','Unassigned',0],
+[8,'Cost mismatch','Vendor credit is not recorded','New','Unassigned',-800],
+[11,'Return request','Received and reconciled','Resolved','Ops',0],
+[13,'Inventory risk','Low units on an active item','New','Unassigned',0],
+[17,'Delivery exception','Carrier update recorded','Resolved','Ops',0]
+];
+const cases=caseSeeds.map(([i,type,summary,stage,owner,variance],n)=>({id:'CASE-'+(340+n),order:orders[i].id,type,summary,stage,owner,tracking:'',note:'',adjust:0,variance,history:[stage==='Resolved'?'Marked resolved in this sample':'Case added to queue']}));
+const inventory=itemLabels.map((item,i)=>({item,sku:'SKU-'+(201+i),outlet:outlets[i%3],stock:([4,28,15,8,0,32,17,44])[i],rate:([8,12,8,10,12,10,8,10])[i]}));
+const navItems=[['overview','▦','Overview'],['cases','☷','Exceptions'],['orders','≡','Orders'],['catalog','◇','Catalog'],['finance','▤','Finance'],['audit','◷','Activity log']];
+const app=document.querySelector('#app'),nav=document.querySelector('.nav');
+const state={view:'overview',filter:'all',outlet:'all',search:'',detail:null,preview:false,confirmed:null,edits:new Map(),review:false,log:[['Case queue loaded','9 sample cases'],['Sample orders loaded','36 records across 3 outlets']],notice:''};
+const esc=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const money=c=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(c/100);
+const tag=(s,t='')=>'<span class="tag '+t+'">'+esc(s)+'</span>';
+const caseTag=c=>tag(c.stage,{New:'yellow',Waiting:'',Resolved:'green'}[c.stage]);
+const title=(k,h,p,a='')=>'<div class="intro"><div><div class="cap">'+k+'</div><h1>'+h+'</h1><p>'+p+'</p></div>'+a+'</div>';
+const cardhead=(h,p,a='')=>'<div class="cardhead"><div><h2>'+h+'</h2>'+(p?'<p class="text-small">'+p+'</p>':'')+'</div>'+a+'</div>';
+const btn=(s,a,v='',cl='')=>'<button class="'+cl+'" data-act="'+a+'" data-val="'+esc(v)+'">'+esc(s)+'</button>';
+const sel=(id,items,v,extra='')=>'<select id="'+id+'" '+extra+'>'+items.map(([val,label])=>'<option value="'+esc(val)+'"'+(val===v?' selected':'')+'>'+esc(label)+'</option>').join('')+'</select>';
+const field=(label,body,wide=false)=>'<label class="field'+(wide?' wide':'')+'">'+label+body+'</label>';
+const table=(head,rows)=>rows.length?'<div class="scroll" tabindex="0" aria-label="Results"><table><thead><tr>'+head.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>':'<div class="empty">No matching records.</div>';
+const openCases=()=>cases.filter(c=>c.stage!=='Resolved');
+const moneySum=(rows,key)=>rows.reduce((a,o)=>a+o[key],0);
+const moneyCost=()=>moneySum(orders,'cost')+(state.confirmed?.delta??0);
+const fmtDay=d=>'Nov '+String(d).padStart(2,'0');
+const log=(what,where)=>state.log.unshift([what,where]);
+function notice(s){state.notice=s}
+function setView(v,filter='all'){state.view=v;state.filter=filter;state.search='';state.detail=null;state.notice=''}
+function outletPass(o){return state.outlet==='all'||o.outlet===state.outlet}
+function searchPass(xs){const q=state.search.trim().toLowerCase();return !q||xs.some(x=>String(x).toLowerCase().includes(q))}
+function filters(options,placeholder){
+ return '<div class="filters">'+sel('outlet',[['all','All outlets'],...outlets.map(x=>[x,x])],state.outlet,'aria-label="Outlet"')+sel('filter',options,state.filter,'aria-label="Status filter"')+'<input id="search" type="search" placeholder="'+placeholder+'" aria-label="'+placeholder+'" value="'+esc(state.search)+'"></div>';
+}
+function navBar(){
+ nav.innerHTML=navItems.map(([v,ico,l])=>'<button data-act="view" data-val="'+v+'"'+(state.view===v?' aria-current="page"':'')+'><i aria-hidden="true">'+ico+'</i>'+l+(v==='cases'?'<b>'+openCases().length+'</b>':'')+'</button>').join('');
+}
+function caseRows(list){return list.map(c=>{const o=orderMap.get(c.order);return [btn(c.id,'case',c.id,'link'),o.id,o.outlet,c.type,'<span class="muted">'+esc(c.summary)+'</span>',caseTag(c),esc(c.owner)]})}
+const cHeads=['Case','Order','Outlet','Issue','Next check','Stage','Owner'];
+function overview(){
+ const gross=moneySum(orders,'paid'),cost=moneyCost();
+ const h=title('Operations / monthly overview','Operations overview','Nov 01–12 · 3 outlets · fictional operating month',btn('Open exceptions →','view','cases','primary'));
+ const metrics=[['Gross order value',money(gross),'36 sample orders'],['Operating contribution',money(gross-cost),state.confirmed?'Includes confirmed bill actuals':'Estimated before overhead'],['Open exceptions',String(openCases().length),cases.filter(x=>x.stage==='New').length+' new · '+cases.filter(x=>x.stage==='Waiting').length+' waiting'],['Pending cost variances',String(statement().filter(r=>r.gap!==0).length),state.confirmed?'Sample statement confirmed':'From sample supplier statement']];
+ const counts=Array.from({length:12},(_,i)=>moneySum(orders.filter(o=>o.day===i+1),'paid'));const max=Math.max(...counts);
+ const chart='<div class="chart" aria-label="Daily order value">'+counts.map((x,i)=>'<div class="barcell"><div class="bar" style="height:'+Math.round(x/max*78)+'px" title="'+fmtDay(i+1)+' · '+money(x)+'"></div><span>'+String(i+1).padStart(2,'0')+'</span></div>').join('')+'</div>';
+ const tasks=[['New exceptions',cases.filter(c=>c.stage==='New').length,'openCases'],['Waiting for follow-up',cases.filter(c=>c.stage==='Waiting').length,'waiting'],['Supplier statement',state.confirmed?'Closed':'Review','finance'],['Low-stock items',inventory.filter(i=>i.stock<9).length,'low']];
+ return h+'<div class="kpis">'+metrics.map(([l,v,s])=>'<div class="card kpi"><span>'+l+'</span><strong>'+v+'</strong><div class="sub">'+s+'</div></div>').join('')+'</div><div class="split"><section class="card">'+cardhead('Order value by day','Nov 01–12 · gross order value',tag('12 days','gray'))+chart+'</section><section class="card">'+cardhead('Needs attention','Review the source record before changing its state.')+'<div class="workitems">'+tasks.map(([label,num,a])=>'<button data-act="'+a+'"><span class="name">'+label+'</span>'+tag(num,'green')+'<span class="arrow">›</span></button>').join('')+'</div></section></div><section class="card">'+cardhead('Active exceptions','Select a case to review the linked order and record a resolution.',btn('All exceptions','view','cases'))+table(cHeads,caseRows(openCases().slice(0,6)))+'</section>';
+}
+function ordersPage(){
+ const list=orders.filter(o=>outletPass(o)&&(state.filter==='all'||o.status===state.filter)&&searchPass([o.id,o.item,o.sku,o.ref]));
+ return title('Operations / orders','Order register','Search by order number, item, SKU, or parcel reference.',btn('Open exceptions','view','cases'))+'<section class="card">'+filters([['all','All order statuses'],...Array.from(new Set(orders.map(o=>o.status))).map(x=>[x,x])],'Search orders, SKUs, parcels')+table(['Order','Day','Outlet','Item / SKU','Units','Gross paid','Fulfillment','Open cases'],list.map(o=>[btn(o.id,'order',o.id,'link'),fmtDay(o.day),o.outlet,o.item+' / '+o.sku,o.units,money(o.paid),tag(o.status,o.status==='Delivered'?'green':'gray'),cases.filter(c=>c.order===o.id&&c.stage!=='Resolved').length]))+'<div class="count">'+list.length+' of '+orders.length+' orders</div></section>';
+}
+function casesPage(){
+ const list=cases.filter(c=>outletPass(orderMap.get(c.order))&&(state.filter==='all'||(state.filter==='open'?c.stage!=='Resolved':c.stage===state.filter))&&searchPass([c.id,c.order,c.type,c.summary,c.owner,orderMap.get(c.order).sku]));
+ return title('Operations / exception ledger','Exception ledger','Track owner, follow-up, and supplier cost changes by order.',btn('Add from order register','view','orders','primary'))+'<section class="card">'+filters([['all','All cases'],['open','Open cases'],['New','New'],['Waiting','Waiting'],['Resolved','Resolved']],'Search order, case, issue or SKU')+table(cHeads,caseRows(list))+'<div class="count">'+list.length+' of '+cases.length+' cases</div></section>';
+}
+const orderFacts=o=>'<div class="metricsline">'+[['Outlet',o.outlet],['Item / SKU',o.item+' / '+o.sku],['Sample parcel',o.ref],['Estimated cost',money(o.cost)]].map(([k,v])=>'<div><span class="sub">'+k+'</span><b>'+v+'</b></div>').join('')+'</div>';
+function orderDetail(id){
+ const o=orderMap.get(id);if(!o)return ordersPage();const related=cases.filter(c=>c.order===id);
+ return title('Operations / order detail',o.id,'Order placed '+fmtDay(o.day)+' · '+o.vendor,btn('Back to orders','view','orders'))+'<section class="card pad">'+tag(o.status,'green')+orderFacts(o)+table(['Case','Issue','Stage','Owner'],related.map(c=>[btn(c.id,'case',c.id,'link'),c.type,caseTag(c),c.owner]))+'<form id="newCase" class="form">'+field('New issue type',sel('caseType',['Return request','Reship','Intercept','Delivery exception','Cost mismatch'].map(x=>[x,x]),'Reship'))+field('What needs checking?','<input id="caseSummary" maxlength="90" required placeholder="Short description">')+'<div class="wide actions"><button class="primary">Create exception</button><span>Order details carry into the case automatically.</span></div></form></section>';
+}
+function caseDetail(id){
+ const c=cases.find(x=>x.id===id);if(!c)return casesPage();const o=orderMap.get(c.order);
+ const gapLine=statement().find(x=>x.id===o.id);const blocked=Boolean(state.confirmed&&gapLine);
+ return title('Operations / case detail',c.id+' · '+c.type,esc(c.summary),btn('Back to exceptions','view','cases'))+
+ '<div class="split"><section class="card pad"><div class="detailbar"><h2>Resolution record</h2>'+caseTag(c)+'</div>'+orderFacts(o)+'<form class="form" id="caseForm">'+
+ field('Owner',sel('owner',['Unassigned','Ops','Dispatch','Finance'].map(x=>[x,x]),c.owner))+
+ field('Stage',sel('stage',['New','Waiting','Resolved'].map(x=>[x,x]),c.stage))+
+ field('Replacement or return reference','<input id="tracking" maxlength="32" placeholder="Optional sample reference" value="'+esc(c.tracking)+'">')+
+ field('Supplier cost adjustment ($)','<input id="adjust" type="number" step="0.01" min="-500" max="500" value="'+(c.adjust/100).toFixed(2)+'"'+(blocked?' disabled':'')+'>')+
+ field('Outcome or next action','<textarea id="caseNote" rows="3" maxlength="320" placeholder="What changed or what needs rechecking?">'+esc(c.note)+'</textarea>',true)+
+ '<div class="wide actions"><button class="primary">Save case</button>'+btn(o.id+' details','order',o.id)+'<span>'+(blocked?'Confirmed invoice locks this adjustment.':'A positive adjustment increases explained cost.')+'</span></div></form></section>'+
+ '<section class="card pad"><h2>Links &amp; activity</h2><p>'+(gapLine?'This order also appears in the sample supplier statement.':'This order is not in the current sample statement.')+'</p>'+(gapLine?'<div class="actions">'+tag(gapLine.gap===0?'No unexplained difference':money(gapLine.gap)+' unexplained',gapLine.gap===0?'green':'yellow')+btn('Recheck statement','openBill')+'</div>':'')+'<ul class="timeline">'+c.history.map(h=>'<li>'+esc(h)+'</li>').join('')+'</ul></section></div>';
+}
+const supplierItems=[[0,1400],[2,0],[4,0],[8,-800],[18,0],[20,0],[24,0],[28,0]];
+function statement(){
+ return supplierItems.map(([i,varc])=>{const o=orders[i],assigned=cases.find(c=>c.order===o.id&&c.type==='Cost mismatch'),applied=cases.filter(c=>c.order===o.id).reduce((a,c)=>a+c.adjust,0);return {id:o.id,estimate:o.cost,actual:o.cost+varc,applied,gap:varc-applied,caseId:assigned?.id}});
+}
+function blockedLine(r){return r.gap!==0 || (r.caseId && cases.find(c=>c.id===r.caseId)?.stage!=='Resolved');}
+function finance(){
+ const rows=statement(),unresolved=rows.filter(blockedLine).length,total=rows.reduce((a,r)=>a+r.actual,0),applied=rows.reduce((a,r)=>a+r.applied,0),gross=moneySum(orders,'paid'),cost=moneyCost();
+ const opts=state.confirmed?tag('Confirmed','green'):!state.preview?btn('Load sample statement','preview','','primary'):tag(unresolved+' unresolved',unresolved?'yellow':'green');
+ return title('Operations / finance','Finance workbench','Preview supplier statements and bring confirmed actuals into monthly contribution.',opts)+
+ '<div class="kpis">'+[['Gross order value',money(gross),'All sample orders'],['Order costs',money(cost),state.confirmed?'Confirmed lines use actuals':'Standard-cost estimate'],['Operating contribution',money(gross-cost),'Before overhead'],['Supplier statement total',state.preview?money(total):'—',state.preview?'8 matched order IDs':'Preview not loaded']].map(([l,v,s])=>'<div class="card kpi"><span>'+l+'</span><strong>'+v+'</strong><div class="sub">'+s+'</div></div>').join('')+'</div>'+
+ '<section class="card">'+cardhead('Supplier statement preview','Demo statement S-007 · reconcile each line before confirming.',state.preview?btn('Recheck','recheck'):'')+
+ (!state.preview?'<p class="empty">Load the synthetic statement to compare estimated and invoiced costs. Previewing does not change totals.</p>':
+ table(['Order','Est. cost','Case adjustment','Invoiced cost','Unexplained','Review'],rows.map(r=>[btn(r.id,'order',r.id,'link'),money(r.estimate),money(r.applied),money(r.actual),tag(money(r.gap),r.gap?'yellow':'green'),r.caseId?btn('Open '+r.caseId,'case',r.caseId,'link'):'—']))+
+ '<div class="banner gate">'+(state.confirmed?'S-007 confirmed. Actuals are reflected in the monthly figure. A repeat preview will not create another record.':unresolved?'Review '+unresolved+' open line(s). Record and resolve linked adjustments before confirming. Differences do not cancel each other.':'Ready to confirm. All statement lines are explained.')+'</div><div class="smallpad actions">'+(!state.confirmed?'<button class="primary" data-act="confirmBill"'+(unresolved?' disabled':'')+'>Confirm sample statement</button>':'')+'<span>'+money(applied)+' in documented case adjustments</span></div>')+'</section>';
+}
+function catalog(){
+ const list=inventory.filter(x=>outletPass(x)&&(state.filter!=='low'||x.stock<9)&&searchPass([x.item,x.sku]));
+ return title('Operations / catalog','Catalog controls','Stage stock or commission changes before they are applied.',state.edits.size?btn('Review '+state.edits.size+' staged changes','review','','primary'):'')+
+ (state.review?'<section class="card" style="margin-bottom:12px">'+cardhead('Confirm staged edits','Changes apply only to this demo; nothing leaves this tab.')+table(['Item','Field','Before','After',''],[...state.edits.values()].map(e=>[e.item,e.field,e.old,e.next,btn('Remove','removeEdit',e.item+'|'+e.field)]))+'<div class="smallpad actions"><button class="primary" data-act="applyEdits"'+(!state.edits.size?' disabled':'')+'>Apply &amp; verify</button>'+btn('Back to catalog','closeReview')+'</div></section>':'')+
+ '<section class="card">'+filters([['all','All stock levels'],['low','Low stock only']],'Search item or SKU')+table(['Item','Outlet','SKU','Stock on hand','Commission','Edit'],list.map(x=>[x.item,x.outlet,x.sku,tag(x.stock,x.stock<9?'yellow':'green'),x.rate+'%',btn('Stage edit','inventory',x.item)]))+'</section>';
+}
+function invDetail(id){
+ const x=inventory.find(o=>o.item===id);if(!x)return catalog();
+ return title('Operations / catalog',x.item,'Edit sample values for '+x.outlet+'.',btn('Back to catalog','view','catalog'))+'<section class="card pad"><h2>Stage changes</h2><form class="form" id="catalogForm">'+
+ field('Stock on hand','<input type="number" id="stock" required min="0" max="999" step="1" value="'+(state.edits.get(id+'|stock')?.next??x.stock)+'">')+field('Commission (%)','<input type="number" id="rate" required min="0" max="50" step="1" value="'+(state.edits.get(id+'|rate')?.next??x.rate)+'">')+'<div class="wide actions"><button class="primary">Stage edits</button><span>The current inventory does not change until review.</span></div></form></section>';
+}
+function audit(){
+ return title('Operations / audit','Activity log','Review what happened in this sample browser tab.')+'<section class="card">'+table(['Action','Detail'],state.log.map(([x,y])=>[esc(x),esc(y)]))+'</section>';
+}
+const storageKey='countercheck-synthetic-demo-v2';
+function restore(){
+ try{
+  const p=JSON.parse(sessionStorage.getItem(storageKey)||'null');if(!p)return;
+  cases.splice(0,cases.length,...p.cases);inventory.splice(0,inventory.length,...p.inventory);
+  if(p.state&&navItems.some(([v])=>v===p.state.view))Object.assign(state,p.state);
+  state.edits=new Map(p.edits);state.notice='';
+ }catch{}
+}
+function save(){
+ try{const {edits,notice,...stored}=state;sessionStorage.setItem(storageKey,JSON.stringify({cases,inventory,state:stored,edits:[...edits]}));}catch{}
+}
+restore();
+function render(focus,selection){
+ save();
+ navBar();
+ const detail=state.detail;
+ const pages={overview,cases:casesPage,orders:ordersPage,catalog,finance,audit};
+ app.innerHTML=(detail?({case:caseDetail,order:orderDetail,inventory:invDetail}[detail.kind](detail.id)):pages[state.view]())+'<div class="notice" role="status" id="notice">'+esc(state.notice)+'</div>';
+ if(focus){const f=app.querySelector(focus);if(f){f.focus();if(selection!==undefined&&f.setSelectionRange)f.setSelectionRange(selection,selection);}}
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-act]');if(!b)return;e.preventDefault();const {act,val}=b.dataset;
+ if(act==='view')setView(val);
+ else if(act==='case'||act==='order'||act==='inventory'){state.view={case:'cases',order:'orders',inventory:'catalog'}[act];state.detail={kind:act,id:val};notice('')}
+ else if(act==='openCases')setView('cases','open');
+ else if(act==='waiting')setView('cases','Waiting');
+ else if(act==='low')setView('catalog','low');
+ else if(act==='finance')setView('finance');
+ else if(act==='openBill'){setView('finance');state.preview=true;}
+ else if(act==='preview'){state.preview=true;log('Supplier statement previewed','S-007 · 8 matched sample orders');}
+ else if(act==='recheck'){notice(statement().filter(blockedLine).length+' lines still need review.');}
+ else if(act==='confirmBill'){const s=statement();if(!state.confirmed&&state.preview&&s.every(r=>!blockedLine(r))){state.confirmed={delta:s.reduce((a,r)=>a+r.actual-r.estimate,0)};log('Supplier statement confirmed','S-007 · actual costs included in monthly contribution');notice('Statement S-007 confirmed.');}}
+ else if(act==='review')state.review=true;
+ else if(act==='closeReview')state.review=false;
+ else if(act==='removeEdit'){state.edits.delete(val);if(!state.edits.size)state.review=false;}
+ else if(act==='applyEdits'){for(const d of state.edits.values()){const record=inventory.find(x=>x.item===d.item);if(record[d.field]!==d.old){log('Staged edit skipped',d.item+' · starting value changed');continue}record[d.field]=d.next;if(record[d.field]===d.next)log('Catalog change applied and verified',d.item+' · '+d.field+' '+d.old+' → '+d.next);}notice('Staged changes applied and verified.');state.edits.clear();state.review=false;}
+ render();
+});
+app.addEventListener('change',e=>{if(['outlet','filter'].includes(e.target.id)){state[e.target.id]=e.target.value;render('#'+e.target.id);}});
+app.addEventListener('input',e=>{if(e.target.id==='search'){const pos=e.target.selectionStart;state.search=e.target.value;render('#search',pos);}});
+app.addEventListener('submit',e=>{
+ const form=e.target;e.preventDefault();if(!form.reportValidity())return;
+ const value=id=>form.querySelector('#'+id).value;
+ if(form.id==='newCase'){
+  const o=orderMap.get(state.detail.id);const summary=value('caseSummary').trim();if(!summary)return;
+  const c={id:'CASE-'+(340+cases.length),order:o.id,type:value('caseType'),summary,stage:'New',owner:'Unassigned',tracking:'',note:'',adjust:0,history:['Created from '+o.id]};
+  cases.unshift(c);log('Exception created',c.id+' · '+o.id);state.detail={kind:'case',id:c.id};state.view='cases';notice(c.id+' created.');
+ }else if(form.id==='caseForm'){
+  const c=cases.find(x=>x.id===state.detail.id),s=value('stage'),note=value('caseNote').trim(),locked=form.querySelector('#adjust').disabled;
+  if(s==='Resolved'&&!note){notice('Add an outcome before resolving this case.');render('#caseNote');return}
+  c.stage=s;c.owner=value('owner');c.tracking=value('tracking').trim();if(!locked)c.adjust=Math.round(Number(value('adjust'))*100);c.note=note;c.history.unshift('Saved as '+s.toLowerCase()+' · '+c.owner);
+  if(note)c.history.unshift(note);
+  log('Case updated',c.id+' · '+s);notice(c.id+' saved.');
+ }else if(form.id==='catalogForm'){
+  const x=inventory.find(o=>o.item===state.detail.id);
+  for(const f of ['stock','rate']){const next=Number(value(f)),key=x.item+'|'+f;if(next===x[f])state.edits.delete(key);else state.edits.set(key,{item:x.item,field:f,old:x[f],next});}
+  setView('catalog');notice(state.edits.size+' change(s) awaiting review.');
+ }
+ render();
+});
+render();
+</script></body></html>
